@@ -22,45 +22,6 @@ async function userInfo() {
 // userInfo()
 
 // 2
-// const [, , operation, name, number] = process.argv;
-// async function phoneContacts(operation, name, number) {
-//   if (operation === "add") {
-//     const readData = (await fs.readFile("contacts.json", "utf-8")) || [];
-//     const parseData = readData.length > 0 ? JSON.parse(readData) : [];
-//     let isNumber = false;
-//     parseData.forEach((contact) => {
-//       if (contact.number === number) {
-//         isNumber = true;
-//       }
-//     });
-//     if (isNumber) {
-//       console.log("number already in the contacts");
-//     } else {
-//       parseData.push({ name: `${name}`, number: `${number}` });
-//       await fs.writeFile("contacts.json", JSON.stringify(parseData));
-//     }
-//   } else if (operation === "show") {
-//     const data = await fs.readFile("contacts.json", "utf-8");
-//     console.log(data);
-//   } else if (operation === "delete") {
-//     const readData = (await fs.readFile("contacts.json", "utf-8")) || [];
-//     const parseData = readData.length > 0 ? JSON.parse(readData) : [];
-//     let isNumber = false;
-//     parseData.forEach((contact) => {
-//       if (contact.number === number) {
-//         isNumber = true;
-//       }
-//     });
-//     if (isNumber) {
-//       parseData = parseData.filter((contact) => contact.number !== number);
-//       await fs.writeFile("contacts.json", JSON.stringify(parseData));
-//     } else {
-//       console.log("no such number");
-//     }
-//   }
-// }
-
-// phoneContacts(operation, name, number);
 
 const [, , operation, number, name] = process.argv;
 
